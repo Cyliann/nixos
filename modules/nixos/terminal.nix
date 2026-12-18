@@ -18,13 +18,14 @@
       ranger
       pistol
     ];
-  };
 
-  programs.yazi = {
-    enable = true;
-    plugins = with pkgs.yaziPlugins; {
-      smart-enter.package = smart-enter;
-      ouch.package = ouch;
+    programs.yazi = {
+      enable = true;
+      plugins = with pkgs.yaziPlugins; {
+        smart-enter = smart-enter;
+        ouch = ouch;
+      };
     };
   };
+
 }
