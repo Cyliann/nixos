@@ -17,7 +17,14 @@
       lf
       ranger
       pistol
-      yazi
     ];
+  };
+
+  programs.yazi = {
+    enable = true;
+    plugins = with pkgs.yaziPlugins; {
+      smart-enter.package = smart-enter;
+      ouch.package = ouch;
+    };
   };
 }
